@@ -3,7 +3,7 @@
 # Yingying Zhao
 
 **AI 应用 & Agent 开发者 · 北京**
-业余喜欢探索 AI 的各种应用场景
+业余探索 AI 的各种应用场景
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Multi-Agent](https://img.shields.io/badge/Multi--Agent-8B5CF6?style=flat-square) ![LLM](https://img.shields.io/badge/LLM-GLM·Claude·Qwen·DeepSeek-8B5CF6?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
